@@ -7,3 +7,7 @@ Exploring the current technologies available:
 
 Detecting Fakes
 * [Reesemblyzer](https://github.com/resemble-ai/Resemblyzer)
+
+Untouched areas? 
+* Turning meaning into words / sentences based on a person's normal vocabulary (how they would say something). 
+* Determining emotion / sentiment of certain sentences (tones). Could be paired with facial recognition or showing eye-rolling etc when conversating.  
