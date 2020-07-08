@@ -4,6 +4,7 @@ Exploring the current technologies available:
 * [Lyrebird](https://www.voices.com/blog/guide-synthetic-ai-human-voice-brand/) Can only find as apart of [Descript](https://www.descript.com/overdub?lyrebird=true)
 * [Voicery](https://www.voicery.com/) Create a unique voice. $0.001 per character
 * [Real-Time Voice Cloning Github](https://github.com/CorentinJ/Real-Time-Voice-Cloning) Service based off of it [Resemble AI](https://www.resemble.ai/)
+* * Requires sign in. Raw audio uploads not available on free plan. 1 voice, 1 user, no API. 
 
 Detecting Fakes
 * [Reesemblyzer](https://github.com/resemble-ai/Resemblyzer)
